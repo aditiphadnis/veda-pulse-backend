@@ -1,0 +1,7 @@
+google-adk>=0.1.0 
+google-cloud-aiplatform
+fastapi
+uvicorn[standard]
+requests
+python-dotenv
+python-multipart
